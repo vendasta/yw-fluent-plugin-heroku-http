@@ -1,0 +1,5 @@
+services:
+  - name: yw-fluent-plugin-heroku-http
+    owner: honey-badger
+    nonServiceType: library
+    description: "Input plugin for fluentd to support Heroku HTTPS log drains"
